@@ -63,7 +63,7 @@ This algorithm generates synthetic scenarios from time series residuals using th
    * $X_0 \sim$ Gaussian Copula with variance-covariance matrix $R_{11}$.
 
 3. Iterative generation:
-   * For $t \in [1, 8759]$:
+   * For $t \in [1, 8759]$: (8759 because we have hourly dataset for a year - but this can be adapted to any time frequency)
 
      * Draw $X_0' \sim$ Gaussian Copula with variance-covariance matrix $\Omega$.
      * Compute:
